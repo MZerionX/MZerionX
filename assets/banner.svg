@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F1E"/>
+      <stop offset="55%" stop-color="#111C3A"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="760" cy="40" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <clipPath id="card">
+      <rect width="900" height="210" rx="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="900" height="210" fill="url(#bg)"/>
+    <rect width="900" height="210" fill="url(#glow)"/>
+    <path d="M0 165 C180 125 320 195 510 155 C680 120 790 165 900 135 L900 210 L0 210 Z" fill="#FFFFFF" fill-opacity="0.04"/>
+    <path d="M0 175 C210 140 360 198 560 164 C715 138 820 172 900 148" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2" fill="none"/>
+
+    <!-- Minimal Emblem -->
+    <g transform="translate(52, 55)">
+      <rect width="100" height="100" rx="26" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+      <circle cx="50" cy="50" r="32" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+      <path d="M27 62 C35 55 43 66 50 60 C58 54 65 63 73 57" stroke="#7DD3FC" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M53 26 L36 52 L49 52 L46 73 L65 46 L51 46 Z" fill="url(#accent)"/>
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="180" y="96" fill="#FFFFFF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">MZerionX</text>
+    <text x="180" y="130" fill="#CBD5E1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Android System &amp; Kernel Modding • HyperOS • iOS Swift</text>
+    <text x="180" y="158" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">AOSP / Device Trees / Magisk Modules / Swift TCA</text>
+  </g>
+</svg>
