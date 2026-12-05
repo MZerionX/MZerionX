@@ -25,14 +25,11 @@
 
 ---
 
-### Избранные проекты / Featured Repositories
+### Избранный проект / Featured Project
 
 | Проект | Направление | Описание |
 | :--- | :--- | :--- |
 | [**poco-x6-hyperos-optimizer**](https://github.com/MZerionX/poco-x6-hyperos-optimizer) | `Magisk` • `Java` • `Shell` | Модуль оптимизации плавности HyperOS 3/4 (Android 16/17) для POCO X6 (`garnet`) + приложение-компаньон |
-| [**android_device_xiaomi_umi_TWRP**](https://github.com/MZerionX/android_device_xiaomi_umi_TWRP) | `C++` • `TWRP` | Дерево сборки TWRP Recovery для Xiaomi Mi 10 (`umi`) |
-| [**sinsperf_kernel_xiaomi_onclite**](https://github.com/MZerionX/sinsperf_kernel_xiaomi_onclite) | `C` • `Linux Kernel` | Кастомное ядро для Redmi 7 / Y3 (`onclite`) |
-| [**OrangeFox-Action-Builder**](https://github.com/MZerionX/OrangeFox-Action-Builder) | `GitHub Actions` | Автоматизированная сборка OrangeFox Recovery через CI |
 
 ---
 
