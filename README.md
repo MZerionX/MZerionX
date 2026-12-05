@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/iOS-Swift%20%26%20TCA-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
   <img src="https://img.shields.io/badge/Linux-Kernel%20%26%20Shell-0F172A?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
   <img src="https://img.shields.io/badge/Magisk-Root%20Modules-00AF9C?style=for-the-badge&logo=magisk&logoColor=white" alt="Magisk" />
+  <a href="https://t.me/mzerionx_project"><img src="https://img.shields.io/badge/Telegram-Обсуждение%20проектов-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </div>
 
 ---
@@ -44,3 +45,9 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 </p>
+
+---
+
+### Обсуждение проектов / Community
+
+- **Telegram:** [t.me/mzerionx_project](https://t.me/mzerionx_project) — новости, тестовые сборки и обсуждение проектов.
